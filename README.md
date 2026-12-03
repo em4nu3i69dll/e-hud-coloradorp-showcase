@@ -67,14 +67,16 @@ Edición de varios elementos y distribución en fila o columna.
 
 <img src="imagenes/20261030/12-seleccion-multiple.png" alt="Selección múltiple de elementos del HUD" width="100%">
 
-## Autor
+## Diseño y creación original
 
-Diseño y desarrollo por **Emanuel Nazareno Duarte (EM4NU3L69dll)**.
+Diseño y creación original por **Emanuel Nazareno Duarte (EM4NU3L69dll)**.
 
 [Perfil](https://github.com/em4nu3i69dll) · [Portafolio](https://em4nu3l69dll.dev/)
 
-## Autoría y autorización
+## Titularidad y diseño
 
-Creado por **Emanuel Nazareno Duarte (EM4NU3L69dll)** en lo relativo a sus implementaciones y aportaciones originales. **Colorado Roleplay y su propietario legítimo** cuentan con autorización amplia para usar, modificar, explotar y autorizar copias del material propio, sin ceder la autoría.
+**Dueño actual del material propio cedido** — [zpawn619](https://github.com/zpawn619).
 
-El autor puede solicitar la retirada de copias que infrinjan sus derechos. Se respetan los permisos concedidos por Emanuel o Colorado Roleplay, las licencias previas y los derechos de terceros. [Condiciones completas](AUTORIZACION-COLORADO.md) · [Autoría y alcance](AUTORIA.md).
+**Diseño y creación original** — Emanuel Nazareno Duarte (EM4NU3L69dll).
+
+zpawn619 tiene la decisión sobre el uso, modificación, distribución, venta y licencias de lo cedido. Emanuel conserva el crédito y no se reserva su control patrimonial. Se respetan las licencias previas y los derechos de terceros. [Declaración de titularidad](TITULARIDAD.md).
